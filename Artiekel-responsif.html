@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f9f9f9;
+        }
+
+        header {
+            background: #fff;
+            padding: 16px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        header img {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 20px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 20px;
+            cursor: pointer;
+        }
+
+        nav ul li {
+            position: relative;
+            padding: 10px 20px;
+        }
+
+        nav ul .submenu {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            min-width: 140px;
+            z-index: 10;
+        }
+
+        nav ul li:hover {
+            background: #f0f0f0;
+        }
+
+        nav ul li:hover .submenu {
+            display: block;
+        }
+
+        nav ul .submenu li {
+            padding: 8px 16px;
+            white-space: nowrap;
+        }
+
+        article {
+            margin-top: 0;
+            padding-left: 120px;
+        }
+
+        article .isi {
+            text-align: justify;
+            padding-right: 350px;
+        }
+
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 16px;
+            margin-top: 32px;
+        }
+
+        section {
+            margin-top: 32px;
+            display: block;
+
+
+            max-width: 1500px;
+            margin-left: 80px;
+            /* Hapus padding-left: 120px; */
+        }
+
+        section figure {
+            max-width: 800px;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        section figure img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            border-radius: 8px;
+        }
+
+        aside {
+            background: #f1f1f1;
+            padding: 16px;
+            border-radius: 6px;
+            margin-top: 24px;
+            align-items: flex-start;
+            margin-bottom:0px;
+            margin-left: 120px;
+            margin-right: 400px;
+
+        }
+       
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="img/Logo-kompascom_-2017.webp" alt="">
+        <nav>
+            <ul>
+                <li>
+                    News
+                    <ul class="submenu">
+                        <li>Nasional</li>
+                        <li>Global</li>
+                        <li>Megapolitan</li>
+                        <li>Regional</li>
+                        <li>Pemilu</li>
+                    </ul>
+                </li>
+                <li>
+                    Nusaraya
+                    <ul class="submenu">
+                        <li>Jawa</li>
+                        <li>Sumatra</li>
+                        <li>Kalimantan</li>
+                        <li>Sulawesi</li>
+                        <li>Maluku & Papua</li>
+                    </ul>
+                </li>
+                <li>
+                    Sport
+                    <ul class="submenu">
+                        <li>Sepakbola</li>
+                        <li>Basket</li>
+                        <li>Badminton</li>
+                        <li>Motorsport</li>
+                    </ul>
+                </li>
+                <li>
+                    Lifestyle
+                    <ul class="submenu">
+                        <li>Travel</li>
+                        <li>Food</li>
+                        <li>Health</li>
+                        <li>Fashion</li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h1 class="judulArtikel">Patrick Kluivert Optimis Timnas Indonesia Lolos ke Piala Dunia 2026</h1>
+            <h6 class="Tanggal">Kompas.com 04/10/2025</h6>
+            <h4 class="Penulis">Penulis : Hammam</h4>
+            <img class="logoUtama" src="img/logo_utama.jpg" srcset="img/logo_utama.jpg 600w, img/logo_utama.jpg 1200w"
+                sizes="(max-width: 1200px) 100vw, 800px" loading="eager" alt="">
+
+            <p class="isi">KOMPAS.com - Pelatih Timnas Indonesia, Patrick Kluivert, menunjukkan keyakinan untuk membawa
+                skuad Garuda terbang ke Piala Dunia 2026. Timnas Indonesia akan mengikuti putaran keempat kualifikasi
+                Piala Dunia 2026 Zona Asia menghadapi Arab Saudi pada Rabu (8/10/2025) dan Irak (11/10/2025) dalam 180
+                menit laga-laga yang akan menentukan arah sepak bola Indonesia. Hanya juara grup yang akan mendapatkan
+                tiket otomatis ke turnamen sepak bola terbesar di dunia tersebut sementara peringkat kedua akan lolos ke
+                ronde lima. Kluivert menilai persiapan tim sudah matang dan para pemain sangat antusias. "Kami percaya
+                diri dan siap memberikan yang terbaik untuk Indonesia," ujar Kluivert dalam konferensi pers.</p>
+        </article>
+        <section>
+            <figure>
+                <img src="img/logo_utama-2.jpg" alt="" loading="lazy">
+                <figcaption>Skuad Timnas Indonesia</figcaption>
+            </figure>
+            <figure>
+                <img src="img/Latihan Timnas.jpeg" alt="" loading="lazy">
+                <figcaption>Latihan Perdana Timnas di Arab Saudi</figcaption>
+            </figure>
+        </section>
+        <aside>
+            <strong>Baca Juga : <a href="#"># Profil Patrick kluivert</a> <a href="#"># Jadwal Timnas Indonesia</a></strong>
+        </aside>
+    </main>
+    <footer>
+        &copy; 2025 - Kompas.com
+    </footer>
+</body>
+
+</html>
